@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: radial-gradient(circle at top, #18181b 0, #020617 55%, #000 100%);
+}
+
+.container-page {
+  @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
+}
+
+.glass-panel {
+  @apply bg-black/60 backdrop-blur-xl border border-white/5 shadow-soft-card rounded-2xl;
+}
+
+.section-padding {
+  @apply py-16 md:py-24;
+}
+
+.badge-pill {
+  @apply inline-flex items-center rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-medium uppercase tracking-[0.2em] text-zinc-300;
+}
+
